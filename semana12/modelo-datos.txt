@@ -1,0 +1,19 @@
+Modelo básico de datos
+
+Entidad: Causa
+
+- id: Identificador único de la causa.
+- titulo: Nombre de la causa.
+- descripcion: Explicación de la problemática o propuesta.
+- fecha: Fecha de creación de la causa.
+
+Esta entidad sirve para almacenar la información principal de cada petición creada por la comunidad.
+
+Entidad: Apoyo
+
+- id: Identificador único del apoyo.
+- causa_id: Identifica a qué causa pertenece el apoyo.
+- nombre: Nombre de la persona que brinda el apoyo.
+- fecha: Fecha en la que se registró el apoyo.
+
+Esta entidad sirve para registrar los apoyos que recibe cada causa y relacionarlos con la petición correspondiente.
